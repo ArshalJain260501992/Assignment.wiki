@@ -13,7 +13,8 @@ Gordon Ramsey, a very smart guy, likes eating food. Now, Gordon is at a restaura
 It is the famous Knapsack Problem.Solved it using the concept of Dynamic Programming.
  
 **Usage**
-1.  Clone repository in eclipse
+1.  Download Lombok and install in eclipse, refer <http://codeomitted.com/setup-lombok-with-stseclipse-based-ide/>  
+2.  Clone repository in eclipse
 2.  Import Project From Master's Working Tree, as a Maven project
 3.  Install TestNg Plugin in eclipse
 4.  Right Click on project and run it as TestNg
